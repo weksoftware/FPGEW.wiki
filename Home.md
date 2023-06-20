@@ -8,7 +8,7 @@
 
 **[Примеры кода можно найти тут](https://github.com/weksoftware/FPGEW/wiki/Examples)**
 
-#### Используемые библиотеки:
+### Используемые библиотеки:
 - SFML
 - DiscordSDK
 - nlohmann JSON
