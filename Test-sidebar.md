@@ -1,2 +1,0 @@
-Test
-Side Bar
