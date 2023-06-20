@@ -1,7 +1,6 @@
 # Примеры кода
 ### Минимальный шаблон кода
-```
-c++
+```c++
 #define _CRT_SECURE_NO_WARNINGS
 
 #include <SFML/System.hpp>
