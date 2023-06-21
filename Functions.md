@@ -61,6 +61,23 @@ void update_engine(Scene &scene)
 
 # Функции работы с сетью
 Функции работы с сетью позволяют отправлять GET и POST запросы.
+## fpgew::https_get_request()
+_модуль main_
+***
+```c++
+fpgew::https_response http_get_request(std::string url);
+```
+Совершает GET http запрос.
+
+### Аргументы
+Принимает `std::string`
+
+### Возвращаемое значение
+Возвращает `fpgew::https_response`
+
+### Пример использования
+Пример использования можно найти [здесь](https://github.com/weksoftware/FPGEW/wiki/Examples#%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-%D0%BA%D0%BE%D0%B4%D0%B0)
+
 ## fpgew::http_get_request()
 _модуль main_
 ***
@@ -76,4 +93,19 @@ fpgew::http_response http_get_request(std::string url);
 Возвращает `fpgew::http_response`
 
 ### Пример использования
-Пример использования можно найти [здесь](https://github.com/weksoftware/FPGEW/wiki/Examples#%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-%D0%BA%D0%BE%D0%B4%D0%B0)
+Пример использования можно найти [здесь](## fpgew::http_get_request()
+_модуль main_
+***
+```c++
+fpgew::https_response http_get_request(std::string url);
+```
+Совершает GET https запрос.
+
+### Аргументы
+Принимает `std::string`
+
+### Возвращаемое значение
+Возвращает `fpgew::https_response`
+
+### Пример использования
+Пример использования можно найти [здесь](https://github.com/weksoftware/FPGEW/wiki/Examples#%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-%D0%BA%D0%BE%D0%B4%D0%B0))
