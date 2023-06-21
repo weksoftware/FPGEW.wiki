@@ -12,4 +12,4 @@ bool run()
 ***
 
 ### Возвращаемое значение
-Возвращает <span style="color:green">true</span> если окно открыто и false, если окно было закрыто.
+Возвращает <div style="color:green">true</div> если окно открыто и false, если окно было закрыто.
