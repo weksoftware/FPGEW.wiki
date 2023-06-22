@@ -77,7 +77,7 @@ int main() {
 		// Выполняется после запуска
 		if (start(scene1)) {
 			// Получение шрифта из файла
-			font1.loadFromFile("font1.ttf");
+			font1.loadFromFile("fonts/montserrat/Montserrat-Black.ttf");
 			// Тестовая надпись
 			scene1.objects.at(0).text_initialization(0, 210, 24, Color::White, L"FPGEW minimal by weksoftware", font1);
 			// Вывод FPS
