@@ -77,7 +77,7 @@ int main() {
 		// Выполняется после запуска
 		if (start(scene1)) {
 			// Получение шрифта из файла
-			font1.loadFromFile("fonts/montserrat/Montserrat-Black.ttf");
+			font1.loadFromFile("fonts/Montserrat/Montserrat-Black.ttf");
 			// Тестовая надпись
 			scene1.objects.at(0).text_initialization(0, 210, 24, Color::White, L"FPGEW minimal by weksoftware", font1);
 			// Вывод FPS
@@ -181,7 +181,7 @@ int main() {
 		// Выполняется после запуска
 		if (start(scene1)) {
 			// Получение шрифта из файла
-			font1.loadFromFile("fonts/montserrat/Montserrat-Black.ttf");
+			font1.loadFromFile("fonts/Montserrat/Montserrat-Black.ttf");
 			// Выводим ответ сервера
 			scene1.objects.at(0).text_initialization(0, 370, 15, Color::White, L"Response: " + string_to_wstring(https_get_request("https://api.weksoftware.ru/test_for_FPGEW.txt").body), font1);
 			// Выводим полученное изображение
