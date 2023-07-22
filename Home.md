@@ -1,5 +1,5 @@
 ## **Добро пожаловать на FPGEW wiki✨**
-
+![banner](https://cloud.weksoftware.ru/imgs/fordocs/bannerfpgew.png)
 ***
 
 **FPGEW разрабатывается на C++ и поддерживает windows и linux**
